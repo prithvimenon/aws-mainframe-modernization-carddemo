@@ -1,0 +1,7 @@
+rootProject.name = 'carddemo'
+
+include 'carddemo-common'
+include 'carddemo-domain'
+include 'carddemo-service'
+include 'carddemo-api'
+include 'carddemo-batch'

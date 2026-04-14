@@ -1,0 +1,13 @@
+plugins {
+    id 'java-library'
+}
+
+dependencies {
+    api project(':carddemo-common')
+
+    api 'org.springframework.boot:spring-boot-starter-data-jpa'
+    api 'org.flywaydb:flyway-core'
+
+    runtimeOnly 'org.postgresql:postgresql'
+    runtimeOnly 'com.h2database:h2'
+}
